@@ -1,0 +1,114 @@
+.badge.bg-strawberry {
+	background-color: #e53935;
+	color: #fff;
+	font-size: 1em;
+	padding: 0.5em 1em;
+	border-radius: 12px;
+}
+
+.navbar[style*='#e53935'],
+.display-4[style*='#e53935'],
+h2[style*='#e53935'] {
+	color: #e53935 !important;
+}
+
+.card.shadow.strawberry {
+	box-shadow: 0 8px 24px rgba(229,57,53,0.12);
+}
+.badge.bg-brown {
+	background-color: #6b3e26;
+	color: #fff;
+	font-size: 1em;
+	padding: 0.5em 1em;
+	border-radius: 12px;
+}
+
+.navbar[style*='#6b3e26'],
+.display-4[style*='#6b3e26'],
+h2[style*='#6b3e26'] {
+	color: #6b3e26 !important;
+}
+
+.card.shadow.coklat {
+	box-shadow: 0 8px 24px rgba(107,62,38,0.12);
+}
+.badge.bg-pink {
+	background-color: #ff69b4;
+	color: #fff;
+	font-size: 1em;
+	padding: 0.5em 1em;
+	border-radius: 12px;
+}
+
+.navbar[style*='#ff69b4'],
+.display-4[style*='#ff69b4'],
+h2[style*='#ff69b4'] {
+	color: #ff69b4 !important;
+}
+
+.card-img-top {
+	border-top-left-radius: 18px;
+	border-top-right-radius: 18px;
+	height: 180px;
+	object-fit: cover;
+}
+
+/* Card shadow pink untuk Barenbliss */
+.card.shadow {
+	box-shadow: 0 8px 24px rgba(255,105,180,0.12);
+}
+
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #e6f7ff;
+	color: #222;
+}
+
+.navbar {
+	box-shadow: 0 2px 8px rgba(0,191,255,0.08);
+}
+
+.jumbotron {
+	background: #e6f7ff;
+	padding-top: 40px;
+	padding-bottom: 40px;
+}
+
+.display-4 {
+	color: #eebbda;
+}
+
+.card {
+	border: none;
+	border-radius: 18px;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+	transform: translateY(-6px) scale(1.03);
+	box-shadow: 0 8px 24px rgba(0,191,255,0.12);
+}
+
+.badge.bg-info {
+	background-color: #eebbda;
+	color: #fff;
+	font-size: 1em;
+	padding: 0.5em 1em;
+	border-radius: 12px;
+}
+
+h2 {
+	color: #eebbda;
+}
+
+section {
+	margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+	.jumbotron img {
+		width: 140px;
+	}
+	.card {
+		margin-bottom: 20px;
+	}
+}
